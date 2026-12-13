@@ -93,7 +93,7 @@ int RiftWii::BootGame(const struct discHdr &gameHeader, const std::string &pack,
 	static const char *videoModes[VIDEO_MODE_MAX] = { "system", "game", "pal50", "pal60", "ntsc", "system", "480p", "480p" };
 	static const char *deflickers[DEFLICKER_MAX] = { "game", "off", "off", "low", "medium", "high" };
 	static const char *languages[CONSOLE_DEFAULT + 1] = { "ja", "en", "de", "fr", "es", "it", "nl", "zh-hans", "zh-hant", "ko", "console" };
-	static const char *servers[PRIVSERV_MAX_CHOICE] = { "off", "off", "wiimmfi", "altwfc", "custom" };
+	static const char *servers[PRIVSERV_MAX_CHOICE] = { "off", "nossl", "wiimmfi", "altwfc", "custom" };
 
 	std::string loader = LoaderPath();
 	if (loader.empty())
