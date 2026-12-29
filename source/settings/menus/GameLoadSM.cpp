@@ -164,7 +164,8 @@ static const char * PrivServText[] =
 	trNOOP( "NoSSL only" ),
 	trNOOP( "Wiimmfi" ),
 	trNOOP( "AltWFC" ),
-	trNOOP( "Custom" )
+	trNOOP( "Custom" ),
+	trNOOP( "OpenPak" )
 };
 
 static const char blocked[22] =
